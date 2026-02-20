@@ -8,7 +8,7 @@ public class VUCourses {
         // We use a Scanner to listen to what the user types in the console
         Scanner input = new Scanner(System.in);
 
-        // Prompt the user for the code as requested in the exam [cite: 25]
+        // Prompt the user for the code as requested in the exam
         System.out.println("Welcome to Victoria University Kampala");
         System.out.print("Please enter your Module Code (BSF, BIT, BCS, or BCE): ");
         String enteredCode = input.nextLine();
@@ -18,7 +18,7 @@ public class VUCourses {
         String courseFees = "";
         boolean isCodeValid = true;
 
-        // Logic to match the code to the university's table [cite: 22]
+        // Logic to match the code to the university's table
         // We use .equalsIgnoreCase so 'bit' works just as well as 'BIT'
         if (enteredCode.equalsIgnoreCase("BSF")) {
             courseName = "BSc. Software Engineering";
@@ -33,7 +33,7 @@ public class VUCourses {
             courseName = "BSc. Computer Engineering";
             courseFees = "950,000";
         } else {
-            // If the code doesn't match anything in the table [cite: 26]
+            // If the code doesn't match anything in the table
             isCodeValid = false;
         }
 
@@ -43,7 +43,7 @@ public class VUCourses {
             System.out.println("Module: " + courseName);
             System.out.println("Tuition: UGX " + courseFees);
         } else {
-            // Specific error message required by your prompt [cite: 26]
+            // Specific error message required by your prompt
             System.out.println("\nWrong Module Code details");
         }
 
